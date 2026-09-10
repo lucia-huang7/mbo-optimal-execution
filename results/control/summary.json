@@ -1,0 +1,1440 @@
+{
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 42017
+  },
+  "fit": [
+    "2025-05-01",
+    "2025-05-02",
+    "2025-05-05",
+    "2025-05-06",
+    "2025-05-07"
+  ],
+  "latency_all": {
+    "clock": {
+      "1": {
+        "adverse_ticks": 0.39115885416666674,
+        "best_ticks": 2,
+        "both_resting": 417598,
+        "cost_ticks": 0.38947482638888886,
+        "fifo_saving_usd": {
+          "lower": -0.0013563368055555555,
+          "mean": -0.0002983940972222222,
+          "negative_days": 3,
+          "positive_days": 4,
+          "upper": 0.0004611545138888889
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0006510416666666297,
+          "negative_days": 0,
+          "positive_days": 3,
+          "upper": 0.0013020833333332593
+        },
+        "fill_flips": 3,
+        "fill_rate": 0.3625108506944445,
+        "immediate_rate": 0.0,
+        "improved": 3,
+        "pairs": 417600,
+        "passive_adverse_ticks": 0.1450287569269763,
+        "passive_rate": 0.3625108506944445,
+        "queue_changed": 981,
+        "queue_gain": -0.0020486155381398133,
+        "queue_mean": 22.04228298611111,
+        "saving_usd": {
+          "lower": -0.002088758680555555,
+          "mean": -0.0006239149305555555,
+          "negative_days": 1,
+          "positive_days": 2,
+          "upper": 0.0001634385850694346
+        },
+        "taker_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0006239149305555555,
+          "negative_days": 2,
+          "positive_days": 6,
+          "upper": 0.0015462239583333335
+        },
+        "touch_rate": 0.19271267361111113,
+        "worse": 1,
+        "worst_ticks": -27
+      },
+      "10": {
+        "adverse_ticks": 0.39111328125,
+        "best_ticks": 0,
+        "both_resting": 417598,
+        "cost_ticks": 0.38942491319444444,
+        "fifo_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_flips": 0,
+        "fill_rate": 0.36250434027777784,
+        "immediate_rate": 4.340277777777778e-06,
+        "improved": 0,
+        "pairs": 417600,
+        "passive_adverse_ticks": 0.14483951678325968,
+        "passive_rate": 0.36250000000000004,
+        "queue_changed": 0,
+        "queue_gain": 0.0,
+        "queue_mean": 22.040339508784054,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "taker_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "touch_rate": 0.19281901041666666,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "100": {
+        "adverse_ticks": 0.39112955729166665,
+        "best_ticks": 2,
+        "both_resting": 417575,
+        "cost_ticks": 0.38943359375000003,
+        "fifo_saving_usd": {
+          "lower": -0.00016343858506944384,
+          "mean": 0.0009223090277777776,
+          "negative_days": 4,
+          "positive_days": 5,
+          "upper": 0.002794053819444444
+        },
+        "fill_change_pp": {
+          "lower": -0.0019531249999993339,
+          "mean": -0.0008680555555551361,
+          "negative_days": 4,
+          "positive_days": 1,
+          "upper": 0.0002170138888890616
+        },
+        "fill_flips": 6,
+        "fill_rate": 0.3624956597222222,
+        "immediate_rate": 5.4253472222222226e-05,
+        "improved": 2,
+        "pairs": 417600,
+        "passive_adverse_ticks": 0.14482087232486812,
+        "passive_rate": 0.36244140625000004,
+        "queue_changed": 2986,
+        "queue_gain": 0.0012609481437645485,
+        "queue_mean": 22.04001052325369,
+        "saving_usd": {
+          "lower": -0.000244140625,
+          "mean": -0.00010850694444444445,
+          "negative_days": 4,
+          "positive_days": 1,
+          "upper": 2.7126736111111113e-05
+        },
+        "taker_saving_usd": {
+          "lower": -0.0008680555555555556,
+          "mean": -0.000244140625,
+          "negative_days": 5,
+          "positive_days": 2,
+          "upper": 0.0004340277777777778
+        },
+        "touch_rate": 0.19296657986111113,
+        "worse": 5,
+        "worst_ticks": -3
+      },
+      "5": {
+        "adverse_ticks": 0.3911089409722222,
+        "best_ticks": 1,
+        "both_resting": 417598,
+        "cost_ticks": 0.38942057291666665,
+        "fifo_saving_usd": {
+          "lower": -0.001247829861111111,
+          "mean": -0.0002170138888888889,
+          "negative_days": 2,
+          "positive_days": 4,
+          "upper": 0.0004611545138888889
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0004340277777781232,
+          "negative_days": 0,
+          "positive_days": 2,
+          "upper": 0.001085069444445308
+        },
+        "fill_flips": 2,
+        "fill_rate": 0.3625086805555556,
+        "immediate_rate": 4.340277777777778e-06,
+        "improved": 2,
+        "pairs": 417600,
+        "passive_adverse_ticks": 0.14482942567306462,
+        "passive_rate": 0.36250434027777784,
+        "queue_changed": 575,
+        "queue_gain": -0.0013975724114955955,
+        "queue_mean": 22.04173708119555,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 5.4253472222222226e-05,
+          "negative_days": 0,
+          "positive_days": 2,
+          "upper": 0.00013563368055555556
+        },
+        "taker_saving_usd": {
+          "lower": 5.4253472222222226e-05,
+          "mean": 0.0005967881944444444,
+          "negative_days": 1,
+          "positive_days": 5,
+          "upper": 0.0014919704861111112
+        },
+        "touch_rate": 0.192734375,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "50": {
+        "adverse_ticks": 0.3911241319444444,
+        "best_ticks": 2,
+        "both_resting": 417590,
+        "cost_ticks": 0.38942708333333337,
+        "fifo_saving_usd": {
+          "lower": -0.002658420138888889,
+          "mean": -0.0007595486111111111,
+          "negative_days": 4,
+          "positive_days": 3,
+          "upper": 0.0003526475694444445
+        },
+        "fill_change_pp": {
+          "lower": -0.0008680555555556912,
+          "mean": -0.00021701388888850648,
+          "negative_days": 2,
+          "positive_days": 1,
+          "upper": 0.0004340277777786783
+        },
+        "fill_flips": 3,
+        "fill_rate": 0.3625021701388889,
+        "immediate_rate": 2.1701388888888886e-05,
+        "improved": 2,
+        "pairs": 417600,
+        "passive_adverse_ticks": 0.14484800156960115,
+        "passive_rate": 0.36248046875,
+        "queue_changed": 1514,
+        "queue_gain": 0.00028647580711677463,
+        "queue_mean": 22.040379631283283,
+        "saving_usd": {
+          "lower": -0.00010850694444444445,
+          "mean": -2.7126736111111113e-05,
+          "negative_days": 2,
+          "positive_days": 1,
+          "upper": 5.4253472222222226e-05
+        },
+        "taker_saving_usd": {
+          "lower": -0.00032552083333333337,
+          "mean": 8.138020833333333e-05,
+          "negative_days": 5,
+          "positive_days": 3,
+          "upper": 0.0005425347222222222
+        },
+        "touch_rate": 0.19289930555555557,
+        "worse": 2,
+        "worst_ticks": -3
+      }
+    },
+    "quote": {
+      "1": {
+        "adverse_ticks": 0.44039670006313336,
+        "best_ticks": 4,
+        "both_resting": 340974,
+        "cost_ticks": 0.4378833206781315,
+        "fifo_saving_usd": {
+          "lower": 0.0010272662069386216,
+          "mean": 0.0015748171870127007,
+          "negative_days": 0,
+          "positive_days": 9,
+          "upper": 0.0021079274742187336
+        },
+        "fill_change_pp": {
+          "lower": 0.006077486924465081,
+          "mean": 0.009650958133124443,
+          "negative_days": 0,
+          "positive_days": 9,
+          "upper": 0.01326328263369819
+        },
+        "fill_flips": 39,
+        "fill_rate": 0.23273571780693128,
+        "immediate_rate": 9.913603362502474e-06,
+        "improved": 38,
+        "pairs": 341004,
+        "passive_adverse_ticks": 0.12548758767620366,
+        "passive_rate": 0.23272580420356875,
+        "queue_changed": 16186,
+        "queue_gain": 0.038031025794732526,
+        "queue_mean": 32.80707424885002,
+        "saving_usd": {
+          "lower": 0.0011479366401010796,
+          "mean": 0.0016786596785390614,
+          "negative_days": 0,
+          "positive_days": 9,
+          "upper": 0.002161890336313652
+        },
+        "taker_saving_usd": {
+          "lower": -0.5587340312623041,
+          "mean": -0.47331910863245713,
+          "negative_days": 10,
+          "positive_days": 0,
+          "upper": -0.3791979381795866
+        },
+        "touch_rate": 0.09735596307286264,
+        "worse": 1,
+        "worst_ticks": -3
+      },
+      "10": {
+        "adverse_ticks": 0.4405331250232517,
+        "best_ticks": 0,
+        "both_resting": 340974,
+        "cost_ticks": 0.4380176134524147,
+        "fifo_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_flips": 0,
+        "fill_rate": 0.23263920822560005,
+        "immediate_rate": 7.870065972166796e-05,
+        "improved": 0,
+        "pairs": 341004,
+        "passive_adverse_ticks": 0.12572584487555682,
+        "passive_rate": 0.23256050756587837,
+        "queue_changed": 0,
+        "queue_gain": 0.0,
+        "queue_mean": 32.84708258242564,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "taker_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "touch_rate": 0.0977215613712214,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "100": {
+        "adverse_ticks": 0.4410489507370029,
+        "best_ticks": 8,
+        "both_resting": 340846,
+        "cost_ticks": 0.43846634974678433,
+        "fifo_saving_usd": {
+          "lower": -0.009037242148977644,
+          "mean": -0.006363412392026502,
+          "negative_days": 9,
+          "positive_days": 0,
+          "upper": -0.004018580948575736
+        },
+        "fill_change_pp": {
+          "lower": -0.041712314789339726,
+          "mean": -0.03477161396265166,
+          "negative_days": 9,
+          "positive_days": 0,
+          "upper": -0.025555601768216248
+        },
+        "fill_flips": 132,
+        "fill_rate": 0.2322914920859735,
+        "immediate_rate": 0.00045674592534140495,
+        "improved": 6,
+        "pairs": 341004,
+        "passive_adverse_ticks": 0.1272337986500284,
+        "passive_rate": 0.2318347461606321,
+        "queue_changed": 57927,
+        "queue_gain": -0.19436529103120642,
+        "queue_mean": 33.051811672321165,
+        "saving_usd": {
+          "lower": -0.007918848348693155,
+          "mean": -0.005609203679620952,
+          "negative_days": 9,
+          "positive_days": 0,
+          "upper": -0.003421705643293053
+        },
+        "taker_saving_usd": {
+          "lower": 0.8819671195233936,
+          "mean": 0.9272122527737995,
+          "negative_days": 0,
+          "positive_days": 10,
+          "upper": 0.9744437651016148
+        },
+        "touch_rate": 0.09843248316935167,
+        "worse": 132,
+        "worst_ticks": -9
+      },
+      "5": {
+        "adverse_ticks": 0.4404426477439262,
+        "best_ticks": 4,
+        "both_resting": 340974,
+        "cost_ticks": 0.43792305066980913,
+        "fifo_saving_usd": {
+          "lower": 0.0005499141325773076,
+          "mean": 0.0010773769086609164,
+          "negative_days": 0,
+          "positive_days": 8,
+          "upper": 0.0015872855129791398
+        },
+        "fill_change_pp": {
+          "lower": 0.00373746563076794,
+          "mean": 0.005983265187500253,
+          "negative_days": 0,
+          "positive_days": 8,
+          "upper": 0.008006215312057377
+        },
+        "fill_flips": 23,
+        "fill_rate": 0.232699040877475,
+        "immediate_rate": 5.501243776516442e-05,
+        "improved": 23,
+        "pairs": 341004,
+        "passive_adverse_ticks": 0.12558651781561686,
+        "passive_rate": 0.2326440284397099,
+        "queue_changed": 8123,
+        "queue_gain": 0.020147056450996986,
+        "queue_mean": 32.826154744684786,
+        "saving_usd": {
+          "lower": 0.0006925597133871355,
+          "mean": 0.0011820347825684933,
+          "negative_days": 0,
+          "positive_days": 8,
+          "upper": 0.0016421863889216368
+        },
+        "taker_saving_usd": {
+          "lower": -0.3752262619263276,
+          "mean": -0.3107257927671291,
+          "negative_days": 10,
+          "positive_days": 0,
+          "upper": -0.2388853270359647
+        },
+        "touch_rate": 0.09749089094691255,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "50": {
+        "adverse_ticks": 0.44081762568918254,
+        "best_ticks": 8,
+        "both_resting": 340907,
+        "cost_ticks": 0.43828947404933916,
+        "fifo_saving_usd": {
+          "lower": -0.005061952270680943,
+          "mean": -0.0033161261770290307,
+          "negative_days": 9,
+          "positive_days": 0,
+          "upper": -0.0018706985355105353
+        },
+        "fill_change_pp": {
+          "lower": -0.024389758326700782,
+          "mean": -0.018948371201058245,
+          "negative_days": 9,
+          "positive_days": 0,
+          "upper": -0.012828433066389255
+        },
+        "fill_flips": 73,
+        "fill_rate": 0.23244972451358947,
+        "immediate_rate": 0.000294319288171694,
+        "improved": 1,
+        "pairs": 341004,
+        "passive_adverse_ticks": 0.12676133387028302,
+        "passive_rate": 0.23215540522541778,
+        "queue_changed": 34724,
+        "queue_gain": -0.11240310216748794,
+        "queue_mean": 32.96589199085583,
+        "saving_usd": {
+          "lower": -0.005237839560521675,
+          "mean": -0.003398257461556251,
+          "negative_days": 9,
+          "positive_days": 0,
+          "upper": -0.0017757670177171083
+        },
+        "taker_saving_usd": {
+          "lower": 0.610117869195759,
+          "mean": 0.6494348724602408,
+          "negative_days": 0,
+          "positive_days": 10,
+          "upper": 0.6906710565620251
+        },
+        "touch_rate": 0.09801913800605225,
+        "worse": 73,
+        "worst_ticks": -9
+      }
+    }
+  },
+  "latency_reference_us": 10,
+  "latency_test": {
+    "clock": {
+      "1": {
+        "adverse_ticks": 0.39947265625,
+        "best_ticks": 2,
+        "both_resting": 230400,
+        "cost_ticks": 0.39724392361111105,
+        "fifo_saving_usd": {
+          "lower": 5.4253472222222226e-05,
+          "mean": 0.0004340277777777778,
+          "negative_days": 0,
+          "positive_days": 3,
+          "upper": 0.0008138020833333334
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0008680555555551361,
+          "negative_days": 0,
+          "positive_days": 2,
+          "upper": 0.0017361111111113825
+        },
+        "fill_flips": 2,
+        "fill_rate": 0.32618055555555553,
+        "immediate_rate": 0.0,
+        "improved": 2,
+        "pairs": 230400,
+        "passive_adverse_ticks": 0.1315989565000088,
+        "passive_rate": 0.32618055555555553,
+        "queue_changed": 668,
+        "queue_gain": -0.0025694444444444445,
+        "queue_mean": 24.271575520833334,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 0.00016276041666666668,
+          "negative_days": 0,
+          "positive_days": 2,
+          "upper": 0.00037977430555555556
+        },
+        "taker_saving_usd": {
+          "lower": -0.00032552083333333337,
+          "mean": 0.00010850694444444445,
+          "negative_days": 2,
+          "positive_days": 2,
+          "upper": 0.0005425347222222222
+        },
+        "touch_rate": 0.17735677083333332,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "10": {
+        "adverse_ticks": 0.3994943576388889,
+        "best_ticks": 0,
+        "both_resting": 230400,
+        "cost_ticks": 0.3972569444444445,
+        "fifo_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_flips": 0,
+        "fill_rate": 0.32617187499999994,
+        "immediate_rate": 0.0,
+        "improved": 0,
+        "pairs": 230400,
+        "passive_adverse_ticks": 0.13165762709530476,
+        "passive_rate": 0.32617187499999994,
+        "queue_changed": 0,
+        "queue_gain": 0.0,
+        "queue_mean": 24.269006076388884,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "taker_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "touch_rate": 0.1774652777777778,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "100": {
+        "adverse_ticks": 0.39951388888888884,
+        "best_ticks": 0,
+        "both_resting": 230390,
+        "cost_ticks": 0.39727430555555554,
+        "fifo_saving_usd": {
+          "lower": -0.00048828125,
+          "mean": -0.00016276041666666668,
+          "negative_days": 3,
+          "positive_days": 2,
+          "upper": 0.00016276041666666668
+        },
+        "fill_change_pp": {
+          "lower": -0.0030381944444435316,
+          "mean": -0.0017361111111102723,
+          "negative_days": 3,
+          "positive_days": 0,
+          "upper": -0.00043402777777701296
+        },
+        "fill_flips": 4,
+        "fill_rate": 0.32615451388888894,
+        "immediate_rate": 4.340277777777777e-05,
+        "improved": 0,
+        "pairs": 230400,
+        "passive_adverse_ticks": 0.13166019018105185,
+        "passive_rate": 0.32611111111111113,
+        "queue_changed": 1600,
+        "queue_gain": 0.0008724681772695217,
+        "queue_mean": 24.268986748851898,
+        "saving_usd": {
+          "lower": -0.0003797743055555556,
+          "mean": -0.0002170138888888889,
+          "negative_days": 3,
+          "positive_days": 0,
+          "upper": -5.4253472222222226e-05
+        },
+        "taker_saving_usd": {
+          "lower": -0.0011393229166666667,
+          "mean": -0.0002170138888888889,
+          "negative_days": 3,
+          "positive_days": 1,
+          "upper": 0.0009765625000000002
+        },
+        "touch_rate": 0.17755208333333333,
+        "worse": 4,
+        "worst_ticks": -1
+      },
+      "5": {
+        "adverse_ticks": 0.3994900173611111,
+        "best_ticks": 1,
+        "both_resting": 230400,
+        "cost_ticks": 0.3972526041666667,
+        "fifo_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0002712673611111111,
+          "negative_days": 0,
+          "positive_days": 2,
+          "upper": 0.0007052951388888889
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0004340277777781232,
+          "negative_days": 0,
+          "positive_days": 1,
+          "upper": 0.0013020833333343695
+        },
+        "fill_flips": 1,
+        "fill_rate": 0.32617621527777774,
+        "immediate_rate": 0.0,
+        "improved": 1,
+        "pairs": 230400,
+        "passive_adverse_ticks": 0.13164785791373912,
+        "passive_rate": 0.32617621527777774,
+        "queue_changed": 376,
+        "queue_gain": -0.0014973958333333334,
+        "queue_mean": 24.270503472222224,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 5.4253472222222226e-05,
+          "negative_days": 0,
+          "positive_days": 1,
+          "upper": 0.00016276041666666668
+        },
+        "taker_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.00010850694444444445,
+          "negative_days": 0,
+          "positive_days": 1,
+          "upper": 0.00032552083333333337
+        },
+        "touch_rate": 0.17739583333333334,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "50": {
+        "adverse_ticks": 0.3994965277777778,
+        "best_ticks": 1,
+        "both_resting": 230395,
+        "cost_ticks": 0.3972569444444445,
+        "fifo_saving_usd": {
+          "lower": -0.0003797743055555556,
+          "mean": -0.00010850694444444445,
+          "negative_days": 3,
+          "positive_days": 1,
+          "upper": 0.0002170138888888889
+        },
+        "fill_change_pp": {
+          "lower": -0.0013020833333310389,
+          "mean": 1.1102230246251565e-15,
+          "negative_days": 1,
+          "positive_days": 1,
+          "upper": 0.0013020833333343695
+        },
+        "fill_flips": 2,
+        "fill_rate": 0.326171875,
+        "immediate_rate": 2.170138888888889e-05,
+        "improved": 1,
+        "pairs": 230400,
+        "passive_adverse_ticks": 0.13166666870985172,
+        "passive_rate": 0.3261501736111111,
+        "queue_changed": 779,
+        "queue_gain": 0.0003342373725770487,
+        "queue_mean": 24.269160632395813,
+        "saving_usd": {
+          "lower": -0.00016276041666666668,
+          "mean": 0.0,
+          "negative_days": 1,
+          "positive_days": 1,
+          "upper": 0.00016276041666666668
+        },
+        "taker_saving_usd": {
+          "lower": -0.00016276041666666668,
+          "mean": 0.00048828125,
+          "negative_days": 2,
+          "positive_days": 3,
+          "upper": 0.0011393229166666667
+        },
+        "touch_rate": 0.1775,
+        "worse": 1,
+        "worst_ticks": -1
+      }
+    },
+    "quote": {
+      "1": {
+        "adverse_ticks": 0.4465202631991336,
+        "best_ticks": 3,
+        "both_resting": 185074,
+        "cost_ticks": 0.44402087390763273,
+        "fifo_saving_usd": {
+          "lower": 0.0011812018286325122,
+          "mean": 0.0016759237908225914,
+          "negative_days": 0,
+          "positive_days": 5,
+          "upper": 0.0021844656690911055
+        },
+        "fill_change_pp": {
+          "lower": 0.005800288148858357,
+          "mean": 0.009001152546699864,
+          "negative_days": 0,
+          "positive_days": 5,
+          "upper": 0.011556239079843489
+        },
+        "fill_flips": 19,
+        "fill_rate": 0.19709237253949605,
+        "immediate_rate": 4.960563520015874e-06,
+        "improved": 18,
+        "pairs": 185094,
+        "passive_adverse_ticks": 0.10079265494568868,
+        "passive_rate": 0.19708741197597604,
+        "queue_changed": 9730,
+        "queue_gain": 0.04372978792783756,
+        "queue_mean": 36.53952324847327,
+        "saving_usd": {
+          "lower": 0.0010493907501431883,
+          "mean": 0.0014064654922931004,
+          "negative_days": 0,
+          "positive_days": 5,
+          "upper": 0.0016931944101381672
+        },
+        "taker_saving_usd": {
+          "lower": -0.6313357153849835,
+          "mean": -0.5419848486392453,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.45263398189350745
+        },
+        "touch_rate": 0.08289572841149632,
+        "worse": 1,
+        "worst_ticks": -3
+      },
+      "10": {
+        "adverse_ticks": 0.44662906861624696,
+        "best_ticks": 0,
+        "both_resting": 185074,
+        "cost_ticks": 0.44413339114701617,
+        "fifo_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_change_pp": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "fill_flips": 0,
+        "fill_rate": 0.19700236101402907,
+        "immediate_rate": 0.0001072245390929809,
+        "improved": 0,
+        "pairs": 185094,
+        "passive_adverse_ticks": 0.10114414620594445,
+        "passive_rate": 0.19689513647493606,
+        "queue_changed": 0,
+        "queue_gain": 0.0,
+        "queue_mean": 36.58620655666014,
+        "saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "taker_saving_usd": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "negative_days": 0,
+          "positive_days": 0,
+          "upper": 0.0
+        },
+        "touch_rate": 0.08315959880733101,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "100": {
+        "adverse_ticks": 0.4471028871877805,
+        "best_ticks": 8,
+        "both_resting": 184992,
+        "cost_ticks": 0.4445319276656924,
+        "fifo_saving_usd": {
+          "lower": -0.007740955716717124,
+          "mean": -0.0060506236090360765,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.004504465890971194
+        },
+        "fill_change_pp": {
+          "lower": -0.03886369871577866,
+          "mean": -0.035483789074083893,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.03217365179876641
+        },
+        "fill_flips": 66,
+        "fill_rate": 0.1966475231232882,
+        "immediate_rate": 0.0005562304382656549,
+        "improved": 5,
+        "pairs": 185094,
+        "passive_adverse_ticks": 0.10266704199289298,
+        "passive_rate": 0.19609129268502254,
+        "queue_changed": 33044,
+        "queue_gain": -0.22441957375271043,
+        "queue_mean": 36.82337773891818,
+        "saving_usd": {
+          "lower": -0.0071180871456206175,
+          "mean": -0.004981706483452303,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.0027990549858068437
+        },
+        "taker_saving_usd": {
+          "lower": 0.8608986692806685,
+          "mean": 0.9439692836361162,
+          "negative_days": 0,
+          "positive_days": 5,
+          "upper": 1.0199690269822566
+        },
+        "touch_rate": 0.08351294241330526,
+        "worse": 66,
+        "worst_ticks": -5
+      },
+      "5": {
+        "adverse_ticks": 0.44655220937619483,
+        "best_ticks": 3,
+        "both_resting": 185074,
+        "cost_ticks": 0.4440589262091367,
+        "fifo_saving_usd": {
+          "lower": 0.0003133707321228509,
+          "mean": 0.0010070753505240268,
+          "negative_days": 0,
+          "positive_days": 4,
+          "upper": 0.0017007799689252028
+        },
+        "fill_change_pp": {
+          "lower": 0.0026980579260832416,
+          "mean": 0.0058065348405811346,
+          "negative_days": 0,
+          "positive_days": 4,
+          "upper": 0.008087307023200707
+        },
+        "fill_flips": 11,
+        "fill_rate": 0.19706042636243487,
+        "immediate_rate": 6.970371413160551e-05,
+        "improved": 11,
+        "pairs": 185094,
+        "passive_adverse_ticks": 0.10106217471872034,
+        "passive_rate": 0.19699072264830328,
+        "queue_changed": 4626,
+        "queue_gain": 0.021821795454907245,
+        "queue_mean": 36.56307381600638,
+        "saving_usd": {
+          "lower": 0.00040722645430641465,
+          "mean": 0.0009308117234930753,
+          "negative_days": 0,
+          "positive_days": 4,
+          "upper": 0.0014209031147410438
+        },
+        "taker_saving_usd": {
+          "lower": -0.4234788847566778,
+          "mean": -0.36068902758548627,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.2978991704142947
+        },
+        "touch_rate": 0.08297437344648761,
+        "worse": 0,
+        "worst_ticks": 0
+      },
+      "50": {
+        "adverse_ticks": 0.4468760194309672,
+        "best_ticks": 8,
+        "both_resting": 185023,
+        "cost_ticks": 0.44435009469967446,
+        "fifo_saving_usd": {
+          "lower": -0.004119820758675235,
+          "mean": -0.002749959329763117,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.0016670498691606305
+        },
+        "fill_change_pp": {
+          "lower": -0.022768300319451207,
+          "mean": -0.017986674126561075,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.011902771580248328
+        },
+        "fill_flips": 34,
+        "fill_rate": 0.19682249427276344,
+        "immediate_rate": 0.0003914792707856565,
+        "improved": 1,
+        "pairs": 185094,
+        "passive_adverse_ticks": 0.10225495525922781,
+        "passive_rate": 0.1964310150019778,
+        "queue_changed": 20217,
+        "queue_gain": -0.13102780969691108,
+        "queue_mean": 36.72701019822214,
+        "saving_usd": {
+          "lower": -0.004387477419754119,
+          "mean": -0.002708794408227537,
+          "negative_days": 5,
+          "positive_days": 0,
+          "upper": -0.0010528600961678043
+        },
+        "taker_saving_usd": {
+          "lower": 0.5933167733130523,
+          "mean": 0.6578071111803614,
+          "negative_days": 0,
+          "positive_days": 5,
+          "upper": 0.7222974490476703
+        },
+        "touch_rate": 0.08321873066266904,
+        "worse": 34,
+        "worst_ticks": -5
+      }
+    }
+  },
+  "mpc_test": {
+    "market": {
+      "cost_ticks": 0.5320160590277777,
+      "exposure_risk": 0.0,
+      "first_cross_share": 1.0,
+      "forced_parent_rate": 0.0,
+      "inventory_seconds": 0.0,
+      "loss_ticks": 0.5320160590277777,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.14782986111111113,
+        "mean": 0.15964192708333333,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.17145399305555556
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.0945039947120988,
+        "mean": 0.09847460830145434,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.10136716926206427
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.10016319444444448,
+        "mean": 0.10949118381076388,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.11779535590277775
+      },
+      "parents": 115200,
+      "passive_share": 0.0,
+      "realized_risk": 0.0,
+      "terminal_share": 0.0
+    },
+    "mpc": {
+      "cost_ticks": 0.3723741319444444,
+      "exposure_risk": 1.2233463756375802,
+      "first_cross_share": 0.5731575520833332,
+      "forced_parent_rate": 0.07378472222222224,
+      "inventory_seconds": 0.2935416666666667,
+      "loss_ticks": 0.43354145072632344,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.0,
+        "mean": 0.0,
+        "negative_days": 0,
+        "positive_days": 0,
+        "upper": 0.0
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.0,
+        "mean": 0.0,
+        "negative_days": 0,
+        "positive_days": 0,
+        "upper": 0.0
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.0,
+        "mean": 0.0,
+        "negative_days": 0,
+        "positive_days": 0,
+        "upper": 0.0
+      },
+      "parents": 115200,
+      "passive_share": 0.1373046875,
+      "realized_risk": 1.0030148654513888,
+      "terminal_share": 0.020646701388888893
+    },
+    "mpc_risk_0": {
+      "cost_ticks": 0.2942621527777778,
+      "exposure_risk": 3.9829463362876454,
+      "first_cross_share": 0.26381944444444444,
+      "forced_parent_rate": 0.18638020833333332,
+      "inventory_seconds": 0.704787326388889,
+      "loss_ticks": 0.49340946959216003,
+      "mpc_cost_saving_ticks": {
+        "lower": -0.08646918402777773,
+        "mean": -0.07811197916666665,
+        "negative_days": 5,
+        "positive_days": 0,
+        "upper": -0.06915798611111111
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.028931661550264064,
+        "mean": 0.05986801886583661,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.09169391432616239
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.011190321180555565,
+        "mean": 0.03703228081597225,
+        "negative_days": 1,
+        "positive_days": 4,
+        "upper": 0.06569997829861117
+      },
+      "parents": 115200,
+      "passive_share": 0.2251584201388889,
+      "realized_risk": 3.3059000651041672,
+      "terminal_share": 0.09991970486111111
+    },
+    "mpc_risk_0.2": {
+      "cost_ticks": 0.4791384548611111,
+      "exposure_risk": 0.15114515282660493,
+      "first_cross_share": 0.8800108506944444,
+      "forced_parent_rate": 0.010546875,
+      "inventory_seconds": 0.08617567274305556,
+      "loss_ticks": 0.4866957125024413,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.09899956597222222,
+        "mean": 0.10676432291666668,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.11452907986111113
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.05119581389535845,
+        "mean": 0.053154261776117914,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.055767592541220525
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.057719618055555574,
+        "mean": 0.06291718207465277,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.06811474609374998
+      },
+      "parents": 115200,
+      "passive_share": 0.04679253472222222,
+      "realized_risk": 0.12607204861111113,
+      "terminal_share": 0.0026410590277777778
+    },
+    "one_step": {
+      "cost_ticks": 0.42040581597222226,
+      "exposure_risk": 0.9646794101856873,
+      "first_cross_share": 0.7167100694444445,
+      "forced_parent_rate": 0.005052083333333334,
+      "inventory_seconds": 0.1311767578125,
+      "loss_ticks": 0.4686397864815066,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.043804253472222235,
+        "mean": 0.048031684027777785,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.052298177083333376
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.03339918673705376,
+        "mean": 0.03509833575518316,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.03684727088067802
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.03528401692708334,
+        "mean": 0.03695670572916668,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.038629394531250014
+      },
+      "parents": 115200,
+      "passive_share": 0.044930555555555564,
+      "realized_risk": 0.7815152994791666,
+      "terminal_share": 0.003372395833333334
+    },
+    "passive": {
+      "cost_ticks": 0.3725672743055556,
+      "exposure_risk": 9.594976686857589,
+      "first_cross_share": 0.0,
+      "forced_parent_rate": 0.9008854166666668,
+      "inventory_seconds": 1.644528537326389,
+      "loss_ticks": 0.8523161086484349,
+      "mpc_cost_saving_ticks": {
+        "lower": -0.016746961805555505,
+        "mean": 0.00019314236111112049,
+        "negative_days": 2,
+        "positive_days": 3,
+        "upper": 0.01498914930555557
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.37714698921718304,
+        "mean": 0.41877465792211155,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.46040232662704
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.30630870225694445,
+        "mean": 0.3391997341579861,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.3721195746527778
+      },
+      "parents": 115200,
+      "passive_share": 0.39185112847222225,
+      "realized_risk": 7.783146701388889,
+      "terminal_share": 0.60814453125
+    },
+    "twap": {
+      "cost_ticks": 0.5206488715277777,
+      "exposure_risk": 3.0516632553728913,
+      "first_cross_share": 0.25,
+      "forced_parent_rate": 0.0,
+      "inventory_seconds": 0.75,
+      "loss_ticks": 0.6732320342964224,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.13901475694444437,
+        "mean": 0.14827473958333331,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.15647352430555556
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.21837437319927316,
+        "mean": 0.23969058357009893,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.26160546484091995
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.21179668443467878,
+        "mean": 0.22938745117187498,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.2512627224392361
+      },
+      "parents": 115200,
+      "passive_share": 0.0,
+      "realized_risk": 2.625269097222222,
+      "terminal_share": 0.0
+    }
+  },
+  "mpc_test_fifo": {
+    "market": {
+      "cost_ticks": 0.5320160590277777,
+      "exposure_risk": 0.0,
+      "first_cross_share": 1.0,
+      "forced_parent_rate": 0.0,
+      "inventory_seconds": 0.0,
+      "loss_ticks": 0.5320160590277777,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.15196397569444448,
+        "mean": 0.16453125,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.17709852430555553
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.09896370216225914,
+        "mean": 0.10204023162441471,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.10401845840052815
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.1051566569010417,
+        "mean": 0.11347970920138888,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.1208254937065972
+      },
+      "parents": 115200,
+      "passive_share": 0.0,
+      "realized_risk": 0.0,
+      "terminal_share": 0.0
+    },
+    "mpc": {
+      "cost_ticks": 0.3674848090277778,
+      "exposure_risk": 1.249820367511706,
+      "first_cross_share": 0.5731575520833332,
+      "forced_parent_rate": 0.09145833333333332,
+      "inventory_seconds": 0.3017811414930555,
+      "loss_ticks": 0.4299758274033631,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.0,
+        "mean": 0.0,
+        "negative_days": 0,
+        "positive_days": 0,
+        "upper": 0.0
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.0,
+        "mean": 0.0,
+        "negative_days": 0,
+        "positive_days": 0,
+        "upper": 0.0
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.0,
+        "mean": 0.0,
+        "negative_days": 0,
+        "positive_days": 0,
+        "upper": 0.0
+      },
+      "parents": 115200,
+      "passive_share": 0.10980468750000001,
+      "realized_risk": 1.0210308159722223,
+      "terminal_share": 0.025197482638888886
+    },
+    "mpc_risk_0": {
+      "cost_ticks": 0.2881206597222222,
+      "exposure_risk": 4.178965953732382,
+      "first_cross_share": 0.26381944444444444,
+      "forced_parent_rate": 0.2053472222222222,
+      "inventory_seconds": 0.7263720703125,
+      "loss_ticks": 0.49706895740884144,
+      "mpc_cost_saving_ticks": {
+        "lower": -0.08821397569444445,
+        "mean": -0.07936414930555555,
+        "negative_days": 5,
+        "positive_days": 0,
+        "upper": -0.06997612847222222
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.032536413545002044,
+        "mean": 0.06709313000547831,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.10258885670356432
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.014057047526041666,
+        "mean": 0.042012830946180565,
+        "negative_days": 1,
+        "positive_days": 4,
+        "upper": 0.0731120062934028
+      },
+      "parents": 115200,
+      "passive_share": 0.17726128472222222,
+      "realized_risk": 3.448570421006944,
+      "terminal_share": 0.11039496527777777
+    },
+    "mpc_risk_0.2": {
+      "cost_ticks": 0.47702039930555556,
+      "exposure_risk": 0.15770819275725512,
+      "first_cross_share": 0.8800108506944444,
+      "forced_parent_rate": 0.013697916666666666,
+      "inventory_seconds": 0.08955512152777778,
+      "loss_ticks": 0.4849058089434183,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.10133029513888889,
+        "mean": 0.10953559027777778,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.11779730902777778
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.05250589192281383,
+        "mean": 0.05492998154005526,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.057631660136790754
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.060489095052083316,
+        "mean": 0.06502197265625,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.06940077039930556
+      },
+      "parents": 115200,
+      "passive_share": 0.036536458333333334,
+      "realized_risk": 0.13075846354166668,
+      "terminal_share": 0.003428819444444444
+    },
+    "one_step": {
+      "cost_ticks": 0.4202517361111111,
+      "exposure_risk": 0.9771278737043099,
+      "first_cross_share": 0.7167100694444445,
+      "forced_parent_rate": 0.005086805555555555,
+      "inventory_seconds": 0.13202256944444443,
+      "loss_ticks": 0.4691081297963266,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.0472243923611111,
+        "mean": 0.05276692708333334,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.058250868055555585
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.036188435701917473,
+        "mean": 0.03913230239296354,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.041975514562457975
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.03853190104166666,
+        "mean": 0.04121177842881944,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.043859130859375026
+      },
+      "parents": 115200,
+      "passive_share": 0.034685329861111114,
+      "realized_risk": 0.7899278428819444,
+      "terminal_share": 0.0035286458333333333
+    },
+    "passive": {
+      "cost_ticks": 0.3771701388888889,
+      "exposure_risk": 10.495607945248121,
+      "first_cross_share": 0.0,
+      "forced_parent_rate": 0.9430555555555555,
+      "inventory_seconds": 1.7241335720486108,
+      "loss_ticks": 0.901950536151295,
+      "mpc_cost_saving_ticks": {
+        "lower": -0.009433593750000002,
+        "mean": 0.009685329861111114,
+        "negative_days": 1,
+        "positive_days": 4,
+        "upper": 0.025807291666666666
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.4174983038089849,
+        "mean": 0.47197470874793196,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.526451113686879
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.3418376193576389,
+        "mean": 0.38160381401909726,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.4231273328993056
+      },
+      "parents": 115200,
+      "passive_share": 0.3055577256944444,
+      "realized_risk": 8.459400499131945,
+      "terminal_share": 0.6944379340277778
+    },
+    "twap": {
+      "cost_ticks": 0.5206488715277777,
+      "exposure_risk": 3.0516632553728913,
+      "first_cross_share": 0.25,
+      "forced_parent_rate": 0.0,
+      "inventory_seconds": 0.75,
+      "loss_ticks": 0.6732320342964224,
+      "mpc_cost_saving_ticks": {
+        "lower": 0.1444835069444444,
+        "mean": 0.15316406249999998,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.1618120659722222
+      },
+      "mpc_loss_saving_ticks": {
+        "lower": 0.2216730912414798,
+        "mean": 0.24325620689305932,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.2665178673768878
+      },
+      "mpc_realized_loss_saving_ticks": {
+        "lower": 0.2147333984375,
+        "mean": 0.23337597656249995,
+        "negative_days": 0,
+        "positive_days": 5,
+        "upper": 0.2566083441840277
+      },
+      "parents": 115200,
+      "passive_share": 0.0,
+      "realized_risk": 2.625269097222222,
+      "terminal_share": 0.0
+    }
+  },
+  "test": [
+    "2025-05-08",
+    "2025-05-09",
+    "2025-05-12",
+    "2025-05-13",
+    "2025-05-14"
+  ],
+  "tick_usd": 12.5
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Residual volatility of an LQD–HYG portfolio</title>
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#10263b;--muted:#42576c;--teal:#006e65;--gold:#a54b0a;--line:#d6e0e8}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:18px/1.45 "Times New Roman",Times,serif;margin:0;font-variant-numeric:tabular-nums}
+main{width:min(1160px,92%);margin:4vh auto}
+header,.row,.controls label,.numbers,.leg{display:flex;align-items:center;justify-content:space-between;gap:.8em}
+header,h2,.tag{font-size:16px;line-height:1.4;font-weight:400;color:var(--muted)}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+b{font-weight:600}
+h1{font-size:clamp(1.7rem,3.1vw,2.45rem);line-height:1.15;font-weight:400;margin:.58em 0 .25em}
+h2{margin:0 0 1.25rem}
+p{color:var(--muted);margin:0 0 1.5rem}
+section{display:grid;grid-template-columns:minmax(240px,27%) 1fr;gap:4%;padding:26px 0;border-block:1px solid var(--line)}
+.controls{border-right:1px solid var(--line);padding-right:12%}
+button{font:inherit;font-size:16px;border:1px solid #476478;color:var(--ink);background:transparent;border-radius:5px;padding:7px 13px;cursor:pointer}
+button:hover{background:#edf5f4}
+label{font-size:16px;cursor:pointer}
+input[type=range]{width:100%;margin:14px 0 21px;accent-color:var(--teal)}
+input[type=checkbox]{accent-color:var(--teal);margin:0;vertical-align:middle}
+output,.teal{color:var(--teal)}
+.gold{color:var(--gold)}
+.sub{color:var(--muted);font-size:15px;margin:8px 0}
+.numbers{justify-content:flex-start;gap:9%;border-bottom:1px solid var(--line);padding:0 0 14px;margin-bottom:13px}
+.numbers strong{display:block;font-size:clamp(22px,2.6vw,32px);line-height:1.3;font-weight:400}
+.numbers span{font-size:15px}
+.chart{min-width:0}
+svg{font-family:inherit;background:var(--bg);display:block;width:100%;margin-top:8px;overflow:visible}
+.legs{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.leg{align-items:flex-start;flex-direction:column;gap:4px}
+.leg b{font-size:21px;font-weight:400}
+footer{padding:22px 0}
+footer p{font-size:15px;margin-top:15px}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:24px}.controls{border-right:none;padding:0}main{margin:18px auto}.numbers{gap:5%}.legs{grid-template-columns:repeat(3,1fr)}.row{flex-wrap:wrap}header{font-size:13px}.numbers span{font-size:12px}}
+</style>
+<main>
+<header><b class="teal">Corporate bond ETFs and factor exposures</b><span>02 Jan – 14 May 2025</span></header>
+<h1>Residual volatility of an LQD–HYG portfolio</h1>
+<p>The curves compare residual return volatility at exchange closing prices and at net asset value for the same $10 million portfolio and hedge ratios.</p>
+<section>
+<div class="controls">
+<div class="row"><h2 style="margin:0">Exposure</h2><button id="reset">Reset</button></div><br>
+<label for="mix">LQD / HYG <output id="mixVal"></output></label>
+<input type="range" id="mix" min="0" max="100" value="60" step="5">
+<label for="rates">Rate coverage <output id="rateVal"></output></label>
+<input type="range" id="rates" min="0" max="150" value="100" step="5">
+<label for="credit">Credit coverage <output id="creditVal"></output></label>
+<input type="range" id="credit" min="0" max="150" value="100" step="5">
+<label><input type="checkbox" id="omit"> Exclude 9 April 2025</label>
+<div class="sub">Largest close–NAV return gap in the original 60/40 sample. This is a sensitivity check.</div>
+<div class="sub" id="count"></div>
+</div>
+<div class="chart">
+<div class="numbers" aria-live="polite">
+<div><span class="gold">Close · σ</span><strong class="gold" id="close"></strong></div>
+<div><span class="teal">NAV · σ</span><strong class="teal" id="nav"></strong></div>
+<div><span>Close variance reduction</span><strong id="reduction"></strong></div>
+</div>
+<div class="row"><span class="tag">Residual return volatility (bp)</span><span class="sub">Vertical line shows selected coverage</span></div>
+<svg id="plot" viewBox="0 0 720 254" role="img" aria-label="Residual standard deviations by credit coverage"></svg>
+<div class="sub" style="text-align:center">Credit offset as a percentage of the fitted spread sensitivity</div>
+</div>
+</section>
+<footer>
+<h2>Hedge targets (USD per basis point)</h2>
+<div class="legs" id="legs"></div>
+<p>Positive values offset losses when rates or spreads rise. Hedge ratios use 2024 NAV regressions. The curves use subsequent sample covariances. Credit uses cash-index OAS changes. The calculation excludes CDX and futures basis, transaction costs and carry. A negative variance reduction means risk increased.</p>
+</footer>
+</main>
+<script id="inputs" type="application/json">{"full":[[2181.617945882767,707.2637482616155,2338.185846111895,1224.540915448635,-1886.3606943056066,-543.0093863306672,-76.80779976227043,-150.17366264774105],[707.2637482616155,946.8838355336461,793.1626340601271,1231.3115377419037,-85.33765574716787,87.7284674590047,-437.2284585211884,-992.2656173532694],[2338.185846111895,793.1626340601271,2795.6639517439967,1776.5392030508258,-1853.2692203230904,-436.62314051995025,-20.879808416579944,-264.8482925607232],[1224.540915448635,1231.3115377419037,1776.5392030508258,2516.1339191631946,-176.87054003008933,213.94111743106785,-392.0782111173618,-1289.901159561133],[-1886.3606943056066,-85.33765574716787,-1853.2692203230904,-176.87054003008933,2318.628011548471,842.4148470366385,-293.11460363806054,-676.9911430492886],[-543.0093863306672,87.7284674590047,-436.62314051995025,213.94111743106785,842.4148470366385,401.7299027071404,-128.8891769198304,-418.5410974157283],[-76.80779976227043,-437.2284585211884,-20.879808416579944,-392.0782111173618,-293.11460363806054,-128.8891769198304,451.80788403962634,619.5543074614061],[-150.17366264774105,-992.2656173532694,-264.8482925607232,-1289.901159561133,-676.9911430492886,-418.5410974157283,619.5543074614061,1405.7545777370296]],"omit":[[2182.3038262024415,690.4248581364525,2278.0738349355515,1100.417597860694,-1939.4414074207143,-579.9853625552246,-92.20926081376868,-120.06625773842882],[690.4248581364525,931.7397147763398,712.2139773328424,1101.7147150103553,-119.465510889783,56.5967649586218,-457.26474369948517,-970.3402224511385],[2278.0738349355515,712.2139773328424,2513.891102119601,1296.6076293762846,-1989.6940659154982,-553.4655837909339,-73.82365075639666,-152.55207751054255],[1100.417597860694,1101.7147150103553,1296.6076293762846,1746.4969618491045,-363.37635674401116,37.67641392514527,-480.6158991589979,-1120.4019496352978],[-1939.4414074207143,-119.465510889783,-1989.6940659154982,-363.37635674401116,2302.0095857698875,810.5625788005157,-315.8638615666151,-642.0490041711785],[-579.9853625552246,56.5967649586218,-553.4655837909339,37.67641392514527,810.5625788005157,366.23605070387055,-149.17637792569545,-382.043991123111],[-92.20926081376868,-457.26474369948517,-73.82365075639666,-480.6158991589979,-315.8638615666151,-149.17637792569545,448.01337281849595,645.9159624788414],[-120.06625773842882,-970.3402224511385,-152.55207751054255,-1120.4019496352978,-642.0490041711785,-382.043991123111,645.9159624788414,1379.1220902453144]],"loadings":[[0.06794240528024917,0.5619055559591282],[1.4243717207127309,2.404788108562495],[3.9318135530568608,0.5748562533457715],[2.8740467862697154,-0.6199295497313433],[9.705592605899568,0.0],[0.0,3.025624860193934]],"count":91}</script>
+<script>
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('inputs').textContent);
+const pct = x => (100*x).toFixed(0)+'%';
+function render() {
+  const w = +el('mix').value/100, r = +el('rates').value/100, c = +el('credit').value/100;
+  const omit = el('omit').checked, S = omit ? data.omit : data.full;
+  const blend = [w,1-w];
+  function vol(close,rate,credit) {
+    const a = [close?0:1,close?1:0,rate,credit].flatMap(v=>blend.map(t=>t*v));
+    let variance=0;
+    for (let i=0;i<8;i++) for(let j=0;j<8;j++) variance+=a[i]*S[i][j]*a[j];
+    return Math.sqrt(Math.max(0,variance));
+  }
+  const nav=vol(false,r,c), close=vol(true,r,c);
+  el('mixVal').value=pct(w)+' / '+pct(1-w);
+  el('rateVal').value=pct(r);
+  el('creditVal').value=pct(c);
+  el('count').textContent=(data.count-Number(omit))+' paired intervals';
+  el('close').textContent=close.toFixed(2)+' bp';
+  el('nav').textContent=nav.toFixed(2)+' bp';
+  el('reduction').textContent=(100*(1-(close/vol(true,0,0))**2)).toFixed(1)+'%';
+  const samples=Array.from({length:151},(_,i)=>i/100);
+  const curves=[true,false].map(k=>samples.map(x=>vol(k,r,x)));
+  const top=Math.ceil(Math.max(...curves.flat())/20)*20;
+  const X=x=>52+633*x/1.5,Y=y=>218-196*y/top;
+  let svg='<g font-size="16" fill="#42576c">';
+  for(let i=0;i<=4;i++){
+    const y=Y(top*i/4);
+    svg+='<path d="M52 '+y+'H685" stroke="#d6e0e8"/><text x="39" y="'+(y+5)+'" text-anchor="end">'+top*i/4+'</text>';
+  }
+  for(let i=0;i<=6;i++) svg+='<text x="'+X(i/4)+'" y="243" text-anchor="middle">'+pct(i/4)+'</text>';
+  svg+='<path d="M'+X(c)+' 18V218" stroke="#60778b" stroke-dasharray="4 4"/>';
+  curves.forEach((series,i)=>{
+    const color=i?'#006e65':'#a54b0a';
+    svg+='<path fill="none" stroke="'+color+'" stroke-width="3" d="M'+series.map((v,j)=>X(samples[j])+','+Y(v)).join(' L')+'"/>';
+    svg+='<circle cx="'+X(c)+'" cy="'+Y(i?nav:close)+'" r="6" stroke="#ffffff" stroke-width="2" fill="'+color+'"/>';
+  });
+  el('plot').innerHTML=svg+'</g>';
+  el('legs').innerHTML=data.loadings.map(([a,b],i)=>{
+    const value=(a*w+b*(1-w))*1000*(i<4?r:c);
+    const title=['2Y','5Y','10Y','30Y','IG OAS','HY OAS'][i];
+    return '<div class="leg"><span class="tag">'+title+'</span><b>'+Math.round(value).toLocaleString('en-US')+'</b></div>';
+  }).join('');
+}
+document.querySelectorAll('input').forEach(item=>item.addEventListener('input',render));
+el('reset').onclick=()=>{el('mix').value=60;el('rates').value=el('credit').value=100;el('omit').checked=false;render()};
+render();
+</script>
+</html>

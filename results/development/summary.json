@@ -1,0 +1,127 @@
+{
+  "dataset": {
+    "action_rows": 222960,
+    "actions_per_context": 8,
+    "physical_decisions": 9290,
+    "trading_days": 13,
+    "urgency_contexts": 27870
+  },
+  "days": [
+    "2025-04-01",
+    "2025-04-02",
+    "2025-04-03",
+    "2025-04-04",
+    "2025-04-07",
+    "2025-04-08",
+    "2025-04-09",
+    "2025-04-10",
+    "2025-04-11",
+    "2025-04-14",
+    "2025-04-15",
+    "2025-04-16",
+    "2025-04-17"
+  ],
+  "integrity": {
+    "complete_action_matrix": true,
+    "fill_latency_defined_when_filled": true,
+    "fills_bounded": true,
+    "finite_metrics": true,
+    "lifecycle_errors_zero": true,
+    "queue_nonnegative": true,
+    "unique_rows": true
+  },
+  "router_lock_sha256": "76eb456e43b9a97b3ec4f27931bb42899607140ea99924a5135136d5250c9c31",
+  "routes": [
+    {
+      "action": "improve_one_tick_then_cross",
+      "adverse_5s_mean_bps": 0.1411678961458337,
+      "completion": 0.9328310010764262,
+      "cost_saving_vs_market": {
+        "ci_lower": 0.09544050796423374,
+        "ci_upper": 0.2240716960605163,
+        "days": 13,
+        "mean": 0.1564576098004629,
+        "repetitions": 2000,
+        "se": 0.033156200222299134,
+        "seed": 2026090821
+      },
+      "cvar90_cost_bps": 0.9985616136177791,
+      "decisions": 9290,
+      "fallback_rate": 0.06716899892357374,
+      "q95_cost_bps": 0.24844103252093117,
+      "raw_cost_mean_bps": 0.17757686236243303,
+      "urgency": "balanced",
+      "utility_mean_bps": 0.4988875709154118,
+      "utility_saving_vs_market": {
+        "ci_lower": -0.06302959802086508,
+        "ci_upper": -0.006236600581237615,
+        "days": 13,
+        "mean": -0.03088236250433868,
+        "repetitions": 2000,
+        "se": 0.014668417109303528,
+        "seed": 2026090821
+      }
+    },
+    {
+      "action": "improve_one_tick_then_cross",
+      "adverse_5s_mean_bps": 0.1411678961458337,
+      "completion": 0.9328310010764262,
+      "cost_saving_vs_market": {
+        "ci_lower": 0.09544050796423374,
+        "ci_upper": 0.2240716960605163,
+        "days": 13,
+        "mean": 0.1564576098004629,
+        "repetitions": 2000,
+        "se": 0.033156200222299134,
+        "seed": 2026090821
+      },
+      "cvar90_cost_bps": 0.9985616136177791,
+      "decisions": 9290,
+      "fallback_rate": 0.06716899892357374,
+      "q95_cost_bps": 0.24844103252093117,
+      "raw_cost_mean_bps": 0.17757686236243303,
+      "urgency": "patient",
+      "utility_mean_bps": 0.32937954117228385,
+      "utility_saving_vs_market": {
+        "ci_lower": 0.04574047466234453,
+        "ci_upper": 0.1045874693877508,
+        "days": 13,
+        "mean": 0.07289440354768023,
+        "repetitions": 2000,
+        "se": 0.01519396799860849,
+        "seed": 2026090821
+      }
+    },
+    {
+      "action": "market_now",
+      "adverse_5s_mean_bps": 0.3220448003745864,
+      "completion": 1.0,
+      "cost_saving_vs_market": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "days": 13,
+        "mean": 0.0,
+        "repetitions": 2000,
+        "se": 0.0,
+        "seed": 2026090821
+      },
+      "cvar90_cost_bps": 0.5634189063623128,
+      "decisions": 9290,
+      "fallback_rate": 0.0,
+      "q95_cost_bps": 0.49763622791739237,
+      "raw_cost_mean_bps": 0.3220445164935442,
+      "urgency": "urgent",
+      "utility_mean_bps": 0.6385287561427668,
+      "utility_saving_vs_market": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "days": 13,
+        "mean": 0.0,
+        "repetitions": 2000,
+        "se": 0.0,
+        "seed": 2026090821
+      }
+    }
+  ],
+  "source": "Converted from the original pipeline run; regenerate with python -m optimal_execution evaluate / audit"
+}

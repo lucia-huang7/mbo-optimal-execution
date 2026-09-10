@@ -1,0 +1,27 @@
+# Historical ETF observations and separate hedge-sizing assumptions.
+fit_start: "2024-01-02"
+fit_end: "2024-12-31"
+test_start: "2025-01-02"
+stress_start: "2025-04-01"
+test_end: "2025-05-14"
+funds:
+  LQD: {portfolio_id: 239566, spread: BAMLC0A0CM, dollars: 6000000, index: CDX.NA.IG, risky_years: 4.5}
+  HYG: {portfolio_id: 239565, spread: BAMLH0A0HYM2, dollars: 4000000, index: CDX.NA.HY, risky_years: 4.0}
+# Stylized CTD dollars per bp per futures contract, before conversion.
+rates:
+  DGS2:  {ctd_dv01: 37, conversion: 0.94}
+  DGS5:  {ctd_dv01: 44, conversion: 0.91}
+  DGS10: {ctd_dv01: 62, conversion: 0.84}
+  DGS30: {ctd_dv01: 137, conversion: 0.79}
+# Synthetic liquidity and risk preferences. Each impact cost is in USD for
+# completing the corresponding target in a single five-minute bucket.
+execution:
+  buckets: 12
+  minutes: 5
+  session_minutes: 390
+  risk_aversion: 0.00005
+  impact_usd: [65, 150, 280, 310, 650, 980]
+  stress_bucket: 4
+  credit_multiplier: 4
+  stress_length: 3
+  square_root_Y: [0.5, 1.0, 1.5]

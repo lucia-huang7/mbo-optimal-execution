@@ -1,0 +1,12 @@
+{
+  "routes": {
+    "balanced": "improve_one_tick_then_cross",
+    "patient": "improve_one_tick_then_cross",
+    "urgent": "market_now"
+  },
+  "selection_days": [
+    "2025-04-01",
+    "2025-04-02"
+  ],
+  "study_sha256": "e045b8d7a9de52d0165dde83f87061cc713a840ce9942e3fc03d1de407c89e4e"
+}

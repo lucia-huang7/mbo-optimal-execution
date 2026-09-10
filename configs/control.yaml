@@ -1,0 +1,24 @@
+# Separate follow-up study. The original April/May router is unchanged.
+fit: ["2025-05-01", "2025-05-02", "2025-05-05", "2025-05-06", "2025-05-07"]
+test: ["2025-05-08", "2025-05-09", "2025-05-12", "2025-05-13", "2025-05-14"]
+warmup_s: 300
+close_buffer_s: 60
+tick_usd: 12.50
+latency:
+  delays_us: [1, 5, 10, 50, 100]
+  reference_us: 10
+  expiry_ms: 500
+  markout_ms: 1000
+mpc:
+  delay_us: 10
+  parent_size: 4
+  step_ms: 250
+  steps: 8
+  horizon: 3
+  risk_weights: [0.0, 0.05, 0.20]
+  primary_weight: 0.05
+  queue_cuts: [10, 30]
+  imbalance_cuts: [-0.33, 0.33]
+  volatility_cut_ticks: 1.0
+  prior_count: 100
+bootstrap: {repetitions: 10000, seed: 42017}

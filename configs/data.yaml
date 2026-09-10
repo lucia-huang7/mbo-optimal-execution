@@ -1,0 +1,34 @@
+dataset: GLBX.MDP3
+symbol: ES.v.0
+stype_in: continuous
+contract: ESM5
+tick_size: 0.25
+
+session:
+  download_start_utc: "00:00:00"
+  rth_open_utc: "13:30:00"
+  rth_close_utc: "20:00:00"
+
+normalization:
+  chunk_records: 250000
+  reference_crosscheck_stride: 100000
+
+days:
+  router_selection: [2025-04-01, 2025-04-02]
+  development: [2025-04-01, 2025-04-02, 2025-04-03, 2025-04-04, 2025-04-07, 2025-04-08, 2025-04-09,
+                2025-04-10, 2025-04-11, 2025-04-14, 2025-04-15, 2025-04-16, 2025-04-17]
+  audit: [2025-04-21, 2025-04-22]
+  validation: [2025-05-01, 2025-05-02, 2025-05-05, 2025-05-06, 2025-05-07, 2025-05-08, 2025-05-09,
+               2025-05-12, 2025-05-13, 2025-05-14]
+
+holdout_criteria:
+  validation:
+    urgency: patient
+    ci_lower_above_zero: true
+    min_positive_days: 7
+
+paths:
+  raw: data/raw
+  normalized: data/normalized
+  replay: data/replay
+  results: results

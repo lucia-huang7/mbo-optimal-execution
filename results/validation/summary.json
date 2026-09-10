@@ -1,0 +1,143 @@
+{
+  "criteria": {
+    "checks": {
+      "ci_lower_above_zero": true,
+      "min_positive_days": true
+    },
+    "passed": true,
+    "specification": {
+      "ci_lower_above_zero": true,
+      "min_positive_days": 7,
+      "urgency": "patient"
+    }
+  },
+  "dataset": {
+    "action_rows": 167520,
+    "actions_per_context": 8,
+    "physical_decisions": 6980,
+    "trading_days": 10,
+    "urgency_contexts": 20940
+  },
+  "days": [
+    "2025-05-01",
+    "2025-05-02",
+    "2025-05-05",
+    "2025-05-06",
+    "2025-05-07",
+    "2025-05-08",
+    "2025-05-09",
+    "2025-05-12",
+    "2025-05-13",
+    "2025-05-14"
+  ],
+  "integrity": {
+    "accounting_identity": true,
+    "complete_action_matrix": true,
+    "fill_latency_defined_when_filled": true,
+    "fills_bounded": true,
+    "finite_metrics": true,
+    "lifecycle_errors_zero": true,
+    "matched_future_per_decision": true,
+    "queue_nonnegative": true,
+    "unique_rows": true
+  },
+  "router_lock_sha256": "76eb456e43b9a97b3ec4f27931bb42899607140ea99924a5135136d5250c9c31",
+  "routes": [
+    {
+      "action": "improve_one_tick_then_cross",
+      "adverse_5s_mean_bps": 0.20660929860849145,
+      "completion": 0.9886819484240688,
+      "cost_saving_vs_market": {
+        "ci_lower": 0.011009755225225602,
+        "ci_upper": 0.02642546957613342,
+        "days": 10,
+        "mean": 0.018302930535477255,
+        "positive_days": 9,
+        "repetitions": 2000,
+        "se": 0.003959044327456688,
+        "seed": 2026090901
+      },
+      "cvar90_cost_bps": 0.2881680700999174,
+      "decisions": 6980,
+      "fallback_rate": 0.011318051575931232,
+      "q95_cost_bps": 0.22204951704230044,
+      "raw_cost_mean_bps": 0.21014820568242082,
+      "urgency": "balanced",
+      "utility_mean_bps": 0.3006264415268468,
+      "utility_saving_vs_market": {
+        "ci_lower": -0.01608035731854431,
+        "ci_upper": -0.0011265168383732174,
+        "days": 10,
+        "mean": -0.00795374148593884,
+        "positive_days": 2,
+        "repetitions": 2000,
+        "se": 0.00379406451371658,
+        "seed": 2026090901
+      }
+    },
+    {
+      "action": "improve_one_tick_then_cross",
+      "adverse_5s_mean_bps": 0.20660929860849145,
+      "completion": 0.9886819484240688,
+      "cost_saving_vs_market": {
+        "ci_lower": 0.011009755225225602,
+        "ci_upper": 0.02642546957613342,
+        "days": 10,
+        "mean": 0.018302930535477255,
+        "positive_days": 9,
+        "repetitions": 2000,
+        "se": 0.003959044327456688,
+        "seed": 2026090901
+      },
+      "cvar90_cost_bps": 0.2881680700999174,
+      "decisions": 6980,
+      "fallback_rate": 0.011318051575931232,
+      "q95_cost_bps": 0.22204951704230044,
+      "raw_cost_mean_bps": 0.21014820568242082,
+      "urgency": "patient",
+      "utility_mean_bps": 0.25389588518429573,
+      "utility_saving_vs_market": {
+        "ci_lower": 0.0002289686840461637,
+        "ci_upper": 0.013282602919417973,
+        "days": 10,
+        "mean": 0.006526573768140635,
+        "positive_days": 7,
+        "repetitions": 2000,
+        "se": 0.003309707844614578,
+        "seed": 2026090901
+      }
+    },
+    {
+      "action": "market_now",
+      "adverse_5s_mean_bps": 0.23033806439187526,
+      "completion": 1.0,
+      "cost_saving_vs_market": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "days": 10,
+        "mean": 0.0,
+        "positive_days": 0,
+        "repetitions": 2000,
+        "se": 0.0,
+        "seed": 2026090901
+      },
+      "cvar90_cost_bps": 0.347663250141625,
+      "decisions": 6980,
+      "fallback_rate": 0.0,
+      "q95_cost_bps": 0.4230834320528008,
+      "raw_cost_mean_bps": 0.2303391175911851,
+      "urgency": "urgent",
+      "utility_mean_bps": 0.35336539599496436,
+      "utility_saving_vs_market": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "days": 10,
+        "mean": 0.0,
+        "positive_days": 0,
+        "repetitions": 2000,
+        "se": 0.0,
+        "seed": 2026090901
+      }
+    }
+  ]
+}

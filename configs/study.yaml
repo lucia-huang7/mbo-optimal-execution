@@ -1,0 +1,26 @@
+arrivals:
+  warmup_seconds: 300
+  grid_seconds: 60
+  close_buffer_seconds: 60
+
+markout_horizons_seconds: [1, 5]
+
+actions:
+  market_now: {price_rule: market, patience_ms: 0}
+  join_best_100ms: {price_rule: join_best, patience_ms: 100}
+  join_best_250ms: {price_rule: join_best, patience_ms: 250}
+  join_best_500ms: {price_rule: join_best, patience_ms: 500}
+  join_best_1000ms: {price_rule: join_best, patience_ms: 1000}
+  improve_one_tick_then_cross: {price_rule: improve_one_tick, patience_ms: 500}
+  join_then_reprice_once: {price_rule: join_best, patience_ms: 1000, reprice_ms: 250}
+  hybrid_passive_then_cross: {price_rule: join_best, patience_ms: 2000}
+
+urgency_profiles:
+  patient: {latency_penalty_bps_per_second: 0.002, incomplete_penalty_bps: 1.0, fallback_penalty_bps: 0.25, adverse_penalty_weight: 0.05}
+  balanced: {latency_penalty_bps_per_second: 0.02, incomplete_penalty_bps: 2.0, fallback_penalty_bps: 0.75, adverse_penalty_weight: 0.10}
+  urgent: {latency_penalty_bps_per_second: 0.10, incomplete_penalty_bps: 4.0, fallback_penalty_bps: 1.50, adverse_penalty_weight: 0.20}
+
+bootstrap:
+  repetitions: 2000
+  seed_development: 2026090821
+  seed_audit: 2026090901

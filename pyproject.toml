@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optimal-execution"
+version = "1.0.0"
+description = "Queue-aware execution research on CME ES Level-3 market-by-order data"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.1,<3",
+  "pyarrow>=14,<20",
+  "PyYAML>=6,<7",
+  "databento>=0.86,<1",
+]
+
+[project.optional-dependencies]
+figures = ["plotly>=6,<7", "kaleido>=1,<2"]
+hedge = ["scipy>=1.12,<2"]
+control-plots = ["matplotlib>=3.9,<4"]
+dev = ["pytest>=8,<9", "scipy>=1.12,<2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
